@@ -25,9 +25,9 @@
 
 <br/>
 
-[![GitHub stars](https://img.shields.io/github/stars/Akshay9024/ecommerce-platform?style=social)](https://github.com/Akshay9024)
+[![GitHub stars](https://img.shields.io/github/stars/Akshay9024/Ecommerce?style=social)](https://github.com/Akshay9024)
 &nbsp;&nbsp;
-[![GitHub forks](https://img.shields.io/github/forks/Akshay9024/ecommerce-platform?style=social)](https://github.com/Akshay9024)
+[![GitHub forks](https://img.shields.io/github/forks/Akshay9024/Ecommerce?style=social)](https://github.com/Akshay9024)
 
 <br/>
 
@@ -252,7 +252,7 @@ The catalog is the centrepiece of MarketNexus — built with an advanced filteri
 ## 📂 Project Structure
 
 ```
-ecommerce-platform/
+Ecommerce/
 │
 ├── manage.py                        # Django entry point
 ├── db.sqlite3                       # Local development database
@@ -334,8 +334,8 @@ Ensure the following are installed before proceeding:
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/Akshay9024/ecommerce-platform.git
-cd ecommerce-platform
+git clone https://github.com/Akshay9024/Ecommerce.git
+cd Ecommerce
 ```
 
 ---
